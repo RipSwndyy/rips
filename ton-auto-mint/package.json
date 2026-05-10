@@ -1,0 +1,26 @@
+{
+  "name": "ton-auto-mint",
+  "version": "1.0.0",
+  "description": "Script auto-mint NFT di blockchain TON - mendukung free mint, paid mint, dan whitelist mint",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "mint": "node index.js",
+    "mint:testnet": "node index.js --testnet"
+  },
+  "keywords": [
+    "ton",
+    "nft",
+    "mint",
+    "auto-mint",
+    "blockchain"
+  ],
+  "author": "RipSwndyy",
+  "license": "MIT",
+  "dependencies": {
+    "@ton/ton": "^13.11.0",
+    "@ton/core": "^0.56.0",
+    "@ton/crypto": "^3.2.0",
+    "@orbs-network/ton-access": "^2.3.3"
+  }
+}

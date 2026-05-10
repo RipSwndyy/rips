@@ -1,0 +1,28 @@
+{
+  "wallet": {
+    "mnemonic": "word1 word2 word3 ... word24",
+    "version": "v4R2"
+  },
+  "network": "mainnet",
+  "mint": {
+    "contract_address": "EQxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "mint_type": "free",
+    "price_per_nft": "0",
+    "quantity": 1,
+    "max_retry": 3,
+    "delay_between_mint_ms": 2000
+  },
+  "whitelist": {
+    "enabled": false,
+    "proof": []
+  },
+  "gas": {
+    "amount": "0.05"
+  },
+  "advanced": {
+    "timeout_sec": 60,
+    "auto_detect_mint_type": true,
+    "loop_mint": false,
+    "loop_count": 1
+  }
+}
